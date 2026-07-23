@@ -2,3 +2,8 @@
 2026-07-23 11:53:45,779 | INFO | Logger configuration successful
 2026-07-23 11:53:45,779 | WARNING | This is a test warning
 2026-07-23 11:53:45,780 | ERROR | This is a test error
+2026-07-23 14:34:24,025 | INFO | ========== EXTRACT STAGE ==========
+2026-07-23 14:34:24,026 | INFO | Reading CSV file...
+2026-07-23 14:34:24,817 | INFO | Rows loaded    : 114000
+2026-07-23 14:34:24,817 | INFO | Columns loaded : 20
+2026-07-23 14:34:24,817 | INFO | Extraction completed successfully.
