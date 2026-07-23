@@ -1,0 +1,4 @@
+2026-07-23 11:53:45,778 | INFO | Spotify ETL Pipeline Started
+2026-07-23 11:53:45,779 | INFO | Logger configuration successful
+2026-07-23 11:53:45,779 | WARNING | This is a test warning
+2026-07-23 11:53:45,780 | ERROR | This is a test error
