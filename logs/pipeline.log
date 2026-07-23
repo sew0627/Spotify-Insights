@@ -22,3 +22,55 @@
 2026-07-23 14:42:17,905 | INFO | Processed dataset saved to:
 C:\Users\sewmi\Desktop\Projects\Spotify-Insights\data\processed\cleaned_tracks.csv
 2026-07-23 14:42:17,906 | INFO | Transformation completed successfully.
+2026-07-23 15:00:40,990 | INFO | ========== EXTRACT STAGE ==========
+2026-07-23 15:00:40,993 | INFO | Reading CSV file...
+2026-07-23 15:00:41,741 | INFO | Rows loaded    : 114000
+2026-07-23 15:00:41,742 | INFO | Columns loaded : 20
+2026-07-23 15:00:41,742 | INFO | Extraction completed successfully.
+2026-07-23 15:00:41,742 | INFO | ========== TRANSFORM STAGE ==========
+2026-07-23 15:00:42,064 | INFO | Removed 450 duplicate rows.
+2026-07-23 15:00:42,155 | INFO | Removed 1 rows with missing values.
+2026-07-23 15:00:42,285 | INFO | Cleaned text columns.
+2026-07-23 15:00:42,290 | INFO | Created duration_minutes column.
+2026-07-23 15:00:42,313 | INFO | Created popularity_category column.
+2026-07-23 15:00:42,336 | INFO | Created energy_level column.
+2026-07-23 15:00:44,573 | INFO | Processed dataset saved to:
+C:\Users\sewmi\Desktop\Projects\Spotify-Insights\data\processed\cleaned_tracks.csv
+2026-07-23 15:00:44,573 | INFO | Transformation completed successfully.
+2026-07-23 15:00:44,574 | INFO | ========== DATA QUALITY REPORT ==========
+2026-07-23 15:00:44,574 | INFO | Final Rows    : 113549
+2026-07-23 15:00:44,574 | INFO | Final Columns : 23
+2026-07-23 15:00:44,628 | INFO | Missing Values: 0
+2026-07-23 15:00:44,888 | INFO | Duplicate Rows: 0
+2026-07-23 15:00:44,888 | INFO | ========== LOAD STAGE ==========
+2026-07-23 15:00:44,894 | INFO | Connected to SQLite database.
+2026-07-23 15:00:46,719 | INFO | 113549 records loaded into 'tracks' table.
+2026-07-23 15:00:47,277 | INFO | Indexes created successfully.
+2026-07-23 15:00:47,280 | INFO | Database connection closed.
+2026-07-23 15:04:43,326 | INFO | ========== SPOTIFY ETL PIPELINE STARTED ==========
+2026-07-23 15:04:43,327 | INFO | ========== EXTRACT STAGE ==========
+2026-07-23 15:04:43,327 | INFO | Reading CSV file...
+2026-07-23 15:04:43,770 | INFO | Rows loaded    : 114000
+2026-07-23 15:04:43,770 | INFO | Columns loaded : 20
+2026-07-23 15:04:43,770 | INFO | Extraction completed successfully.
+2026-07-23 15:04:43,770 | INFO | ========== TRANSFORM STAGE ==========
+2026-07-23 15:04:43,929 | INFO | Removed 450 duplicate rows.
+2026-07-23 15:04:43,959 | INFO | Removed 1 rows with missing values.
+2026-07-23 15:04:44,017 | INFO | Cleaned text columns.
+2026-07-23 15:04:44,022 | INFO | Created duration_minutes column.
+2026-07-23 15:04:44,033 | INFO | Created popularity_category column.
+2026-07-23 15:04:44,050 | INFO | Created energy_level column.
+2026-07-23 15:04:44,955 | INFO | Processed dataset saved to:
+C:\Users\sewmi\Desktop\Projects\Spotify-Insights\data\processed\cleaned_tracks.csv
+2026-07-23 15:04:44,955 | INFO | Transformation completed successfully.
+2026-07-23 15:04:44,955 | INFO | ========== DATA QUALITY REPORT ==========
+2026-07-23 15:04:44,956 | INFO | Final Rows    : 113549
+2026-07-23 15:04:44,956 | INFO | Final Columns : 23
+2026-07-23 15:04:44,982 | INFO | Missing Values: 0
+2026-07-23 15:04:45,138 | INFO | Duplicate Rows: 0
+2026-07-23 15:04:45,139 | INFO | ========== LOAD STAGE ==========
+2026-07-23 15:04:45,143 | INFO | Connected to SQLite database.
+2026-07-23 15:04:45,701 | INFO | 113549 records loaded into 'tracks' table.
+2026-07-23 15:04:46,410 | INFO | Indexes created successfully.
+2026-07-23 15:04:46,411 | INFO | Database connection closed.
+2026-07-23 15:04:46,411 | INFO | ========== PIPELINE COMPLETED SUCCESSFULLY ==========
