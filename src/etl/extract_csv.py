@@ -1,8 +1,8 @@
 import os
 import pandas as pd
 
-from src.config import RAW_DATA_PATH
-from src.logger import setup_logger
+from src.utils.config import RAW_DATA_PATH
+from src.utils.logger import setup_logger
 
 logger = setup_logger()
 

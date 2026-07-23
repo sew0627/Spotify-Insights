@@ -1,6 +1,6 @@
 import sqlite3
 
-from src.config import DATABASE_PATH
+from src.utils.config import DATABASE_PATH
 
 connection = sqlite3.connect(DATABASE_PATH)
 

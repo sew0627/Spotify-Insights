@@ -1,4 +1,4 @@
-from src.config import *
+from src.utils.config import *
 
 print("BASE DIR:")
 print(BASE_DIR)

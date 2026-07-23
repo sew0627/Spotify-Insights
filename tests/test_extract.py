@@ -1,4 +1,4 @@
-from src.extract_csv import extract_data
+from src.etl.extract_csv import extract_data
 
 df = extract_data()
 

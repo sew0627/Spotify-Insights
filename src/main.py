@@ -1,7 +1,7 @@
-from src.extract_csv import extract_data
-from src.transform import transform_data
-from src.load_database import load_to_database
-from src.logger import setup_logger
+from src.etl.extract_csv import extract_data
+from src.etl.transform import transform_data
+from src.database.load_database import load_to_database
+from src.utils.logger import setup_logger
 
 logger = setup_logger()
 

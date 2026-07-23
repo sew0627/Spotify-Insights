@@ -1,8 +1,8 @@
 import os
 import sqlite3
 
-from src.config import DATABASE_PATH
-from src.logger import setup_logger
+from src.utils.config import DATABASE_PATH
+from src.utils.logger import setup_logger
 
 logger = setup_logger()
 
